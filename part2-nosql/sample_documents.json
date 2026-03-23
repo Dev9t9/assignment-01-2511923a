@@ -1,0 +1,56 @@
+[
+  {
+    "product_id": "E1001",
+    "name": "Sony Noise Cancelling Headphones",
+    "category": "Electronics",
+    "price": 25000,
+    "specs": {
+      "voltage": "5V",
+      "warranty_months": 24,
+      "battery_life": "30 hours"
+    },
+    "features": [
+      "Bluetooth 5.0",
+      "Active Noise Cancellation"
+    ],
+    "in_stock": true
+  },
+  {
+    "product_id": "C2001",
+    "name": "Men's Cotton T-Shirt",
+    "category": "Clothing",
+    "price": 999,
+    "attributes": {
+      "size": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "color": [
+        "Black",
+        "White",
+        "Navy"
+      ],
+      "material": "100% Cotton"
+    },
+    "care_instructions": "Machine wash cold",
+    "in_stock": true
+  },
+  {
+    "product_id": "G3001",
+    "name": "Organic Almond Milk",
+    "category": "Groceries",
+    "price": 350,
+    "nutritional_info": {
+      "calories": 60,
+      "protein_g": 1,
+      "sugar_g": 0
+    },
+    "allergens": [
+      "Tree Nuts"
+    ],
+    "expiry_date": "2024-11-15T00:00:00Z",
+    "in_stock": true
+  }
+]
